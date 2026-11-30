@@ -82,6 +82,7 @@ class RegisterTree(Tree):
                     current_level = current_level.add(split_name[0])
                 split_name = split_name[1:]
 
+            current_level.allow_expand = True
             current_level.add_leaf(split_name[0])
 
     def on_tree_node_selected(self, selected):
